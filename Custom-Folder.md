@@ -1,1 +1,0 @@
-This is an option to create a custom folder.
